@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A1F9231-3247-4CD6-ADF3-C1C8EE8ABB18}|ProductMicroService.API\\ProductMicroService.API.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\productmicroservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A1F9231-3247-4CD6-ADF3-C1C8EE8ABB18}|ProductMicroService.API\\ProductMicroService.API.csproj|solutionrelative:productmicroservice.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\dataaccesslayer\\dependecyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\dependecyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\dataaccesslayer\\repositorycontracts\\iproductsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repositorycontracts\\iproductsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A1F9231-3247-4CD6-ADF3-C1C8EE8ABB18}|ProductMicroService.API\\ProductMicroService.API.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\productmicroservice.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A1F9231-3247-4CD6-ADF3-C1C8EE8ABB18}|ProductMicroService.API\\ProductMicroService.API.csproj|solutionrelative:productmicroservice.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A1F9231-3247-4CD6-ADF3-C1C8EE8ABB18}|ProductMicroService.API\\ProductMicroService.API.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\productmicroservice.api\\productmicroservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A1F9231-3247-4CD6-ADF3-C1C8EE8ABB18}|ProductMicroService.API\\ProductMicroService.API.csproj|solutionrelative:productmicroservice.api\\productmicroservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\dataaccesslayer\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\businesslogiclayer\\servicecontracts\\iproductsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\servicecontracts\\iproductsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 201,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\ProductMicroService.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\ProductMicroService.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "ProductMicroService.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T07:26:50.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\ProductMicroService.API\\Program.cs",
+              "RelativeDocumentMoniker": "ProductMicroService.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\ProductMicroService.API\\Program.cs",
+              "RelativeToolTip": "ProductMicroService.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T07:19:33.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductMicroService.API",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\ProductMicroService.API\\ProductMicroService.API.csproj",
+              "RelativeDocumentMoniker": "ProductMicroService.API\\ProductMicroService.API.csproj",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\ProductMicroService.API\\ProductMicroService.API.csproj",
+              "RelativeToolTip": "ProductMicroService.API\\ProductMicroService.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-14T07:19:29.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\Context\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DataAccessLayer\\Context\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T07:03:44.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DependecyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\DependecyInjection.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DependecyInjection.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\DependecyInjection.cs",
+              "RelativeToolTip": "DataAccessLayer\\DependecyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:49:53.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IProductsService.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:35:26.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IProductsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\RepositoryContracts\\IProductsRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\RepositoryContracts\\IProductsRepository.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\RepositoryContracts\\IProductsRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\RepositoryContracts\\IProductsRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T06:34:51.505Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

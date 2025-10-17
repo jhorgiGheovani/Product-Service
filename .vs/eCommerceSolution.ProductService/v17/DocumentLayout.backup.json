@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\businesslogiclayer\\servicecontracts\\iproductsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\servicecontracts\\iproductsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\businesslogiclayer\\services\\productsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\services\\productsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\businesslogiclayer\\dto\\productaddrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\dto\\productaddrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\businesslogiclayer\\dto\\categoryoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\dto\\categoryoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\dataaccesslayer\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\businesslogiclayer\\mappers\\productaddrequesttoproductmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\mappers\\productaddrequesttoproductmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\businesslogiclayer\\mappers\\producttoproductresponsemappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0DACC04-D3D5-40D1-8AB3-D0089AA20025}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\mappers\\producttoproductresponsemappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\asani\\desktop\\project\\microservice\\ecommercesolution.productservice\\dataaccesslayer\\repositories\\productsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{305AF9BA-7035-46F0-9762-541F7286F1A8}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\repositories\\productsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 201,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsService.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\Services\\ProductsService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Services\\ProductsService.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\Services\\ProductsService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Services\\ProductsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:24:25.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IProductsService.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\ServiceContracts\\IProductsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:24:23.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\Entities\\Product.cs",
+              "RelativeToolTip": "DataAccessLayer\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:01:45.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductAddRequestToProductMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\Mappers\\ProductAddRequestToProductMappingProfile.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Mappers\\ProductAddRequestToProductMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\Mappers\\ProductAddRequestToProductMappingProfile.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Mappers\\ProductAddRequestToProductMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T13:01:10.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductToProductResponseMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\Mappers\\ProductToProductResponseMappingProfile.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\Mappers\\ProductToProductResponseMappingProfile.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\Mappers\\ProductToProductResponseMappingProfile.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\Mappers\\ProductToProductResponseMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:39:16.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductAddRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\DTO\\ProductAddRequest.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\DTO\\ProductAddRequest.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\DTO\\ProductAddRequest.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\DTO\\ProductAddRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:39:06.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\DTO\\CategoryOptions.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\DTO\\CategoryOptions.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\BusinessLogicLayer\\DTO\\CategoryOptions.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\DTO\\CategoryOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T12:39:02.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\Repositories\\ProductsRepository.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Repositories\\ProductsRepository.cs",
+              "ToolTip": "C:\\Users\\Asani\\Desktop\\Project\\microservice\\eCommerceSolution.ProductService\\DataAccessLayer\\Repositories\\ProductsRepository.cs",
+              "RelativeToolTip": "DataAccessLayer\\Repositories\\ProductsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T13:14:34.424Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
